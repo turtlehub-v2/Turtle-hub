@@ -10,4 +10,4 @@
 🌑🌑🌑🌕🌕🌑🌑🌑🌑🌑🌕🌕🌑🌑🌑🌑🌕🌕🌑🌑🌑🌔🌕🌕🌕🌕🌕🌖🌑🌑🌕🌕🌗🌑🌑🌒🌕🌕🌑
 🌑🌑🌑🌕🌕🌑🌑🌑🌑🌑🌕🌕🌑🌑🌑🌑🌕🌕🌑🌑🌑🌑🌑🌑🌕🌕🌗🌑🌑🌑🌕🌕🌗🌑🌑🌑🌔🌕🌖
 ]]--
-loadstring(game:HttpGet("https://pastefy.app/46ccjjUk/raw"))()
+loadstring(game:HttpGet("https://pastefy.app/IAzD6Ccl/raw"))()
